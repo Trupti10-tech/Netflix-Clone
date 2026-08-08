@@ -1,0 +1,95 @@
+body{
+    margin: 0;
+    background-image: url(wp4428130.jpg);
+}
+
+#header{
+    display: flex;
+    align-items: center;
+    margin: 30px;
+}
+li{
+    color:white;
+}
+#logo{
+    width:150px ;
+    height:60px ;
+    margin-left: 90px;
+    margin-right: 50px;
+                    
+        }
+#nav-container{
+    display: inline-block;
+    font-family:Georgia, 'Times New Roman', Times, serif;           
+}
+li.nav-iteam{
+    display: inline-block;
+    padding: 20px;
+    font-size: 13px;
+}
+#logo1{
+    height: 30px;
+    width:  30px;           
+}
+#main{
+    color: white;
+    margin-left: 50px;
+}
+h1{
+    font-size:80px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+h2{
+    letter-spacing: 10px;
+    font-size: 18px;
+}
+#net{
+    display: flex;           
+    align-items: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -15px;
+}
+#content{
+            
+    width: 600px;
+    margin-top: 0;
+}
+p{
+    font-size: medium;
+     margin-top: 0;
+            
+}
+#more-info{
+    background: rgba(80, 80, 80, 0.8);
+    color: white;
+}
+#buttons{
+    margin-top: 100px;
+}
+
+    #buttons button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#like{
+    color: white;
+    margin-top: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+#movie img{
+    height: 400px;
+    width: 300px;
+}
+#movie{
+
+    overflow-x: scroll;
+    width: 100%;
+    white-space: nowrap;
+    gap: 0;
+}
